@@ -1,0 +1,20 @@
+{
+  "origin": "inline preview with simulated storage",
+  "teacher_save": "passed",
+  "mixed_assignment_timer_summary": "passed",
+  "native_mouse_drag": "passed",
+  "click_place": "passed",
+  "fullscreen": "passed",
+  "display_settings": "passed",
+  "all_rounds": {
+    "tested": 7524,
+    "errors": []
+  },
+  "rotation": {
+    "banks": 72,
+    "days": 2508,
+    "practice": 72,
+    "weekday": 2160
+  },
+  "page_errors": []
+}

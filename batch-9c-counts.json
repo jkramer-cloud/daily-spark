@@ -1,0 +1,482 @@
+{
+  "grammar": {
+    "5-6": {
+      "before": 60,
+      "added": 30,
+      "total": 90,
+      "daily_days": 30
+    },
+    "7-8": {
+      "before": 57,
+      "added": 33,
+      "total": 90,
+      "daily_days": 30
+    },
+    "9-12": {
+      "before": 60,
+      "added": 30,
+      "total": 90,
+      "daily_days": 30
+    }
+  },
+  "timeline": {
+    "5-6": {
+      "before": 90,
+      "added": 0,
+      "total": 90,
+      "daily_days": 30
+    },
+    "7-8": {
+      "before": 90,
+      "added": 0,
+      "total": 90,
+      "daily_days": 30
+    },
+    "9-12": {
+      "before": 90,
+      "added": 0,
+      "total": 90,
+      "daily_days": 30
+    }
+  },
+  "science": {
+    "5-6": {
+      "before": 78,
+      "added": 12,
+      "total": 90,
+      "daily_days": 30
+    },
+    "7-8": {
+      "before": 78,
+      "added": 12,
+      "total": 90,
+      "daily_days": 30
+    },
+    "9-12": {
+      "before": 78,
+      "added": 12,
+      "total": 90,
+      "daily_days": 30
+    }
+  },
+  "vocabulary": {
+    "5-6": {
+      "before": 84,
+      "added": 6,
+      "total": 90,
+      "daily_days": 30
+    },
+    "7-8": {
+      "before": 84,
+      "added": 6,
+      "total": 90,
+      "daily_days": 30
+    },
+    "9-12": {
+      "before": 84,
+      "added": 6,
+      "total": 90,
+      "daily_days": 30
+    }
+  },
+  "geography": {
+    "5-6": {
+      "before": 72,
+      "added": 18,
+      "total": 90,
+      "daily_days": 30
+    },
+    "7-8": {
+      "before": 69,
+      "added": 21,
+      "total": 90,
+      "daily_days": 30
+    },
+    "9-12": {
+      "before": 69,
+      "added": 21,
+      "total": 90,
+      "daily_days": 30
+    }
+  },
+  "graph": {
+    "5-6": {
+      "before": 168,
+      "added": 0,
+      "total": 168,
+      "daily_days": 56
+    },
+    "7-8": {
+      "before": 168,
+      "added": 0,
+      "total": 168,
+      "daily_days": 56
+    },
+    "9-12": {
+      "before": 168,
+      "added": 0,
+      "total": 168,
+      "daily_days": 56
+    }
+  },
+  "paragraph": {
+    "5-6": {
+      "before": 57,
+      "added": 33,
+      "total": 90,
+      "daily_days": 30
+    },
+    "7-8": {
+      "before": 57,
+      "added": 33,
+      "total": 90,
+      "daily_days": 30
+    },
+    "9-12": {
+      "before": 69,
+      "added": 21,
+      "total": 90,
+      "daily_days": 30
+    }
+  },
+  "variable": {
+    "5-6": {
+      "before": 72,
+      "added": 18,
+      "total": 90,
+      "daily_days": 30
+    },
+    "7-8": {
+      "before": 72,
+      "added": 18,
+      "total": 90,
+      "daily_days": 30
+    },
+    "9-12": {
+      "before": 72,
+      "added": 18,
+      "total": 90,
+      "daily_days": 30
+    }
+  },
+  "digital": {
+    "5-6": {
+      "before": 54,
+      "added": 36,
+      "total": 90,
+      "daily_days": 30
+    },
+    "7-8": {
+      "before": 54,
+      "added": 36,
+      "total": 90,
+      "daily_days": 30
+    },
+    "9-12": {
+      "before": 54,
+      "added": 36,
+      "total": 90,
+      "daily_days": 30
+    }
+  },
+  "rhythm": {
+    "5-6": {
+      "before": 156,
+      "added": 0,
+      "total": 156,
+      "daily_days": 52
+    },
+    "7-8": {
+      "before": 162,
+      "added": 0,
+      "total": 162,
+      "daily_days": 54
+    },
+    "9-12": {
+      "before": 168,
+      "added": 0,
+      "total": 168,
+      "daily_days": 56
+    }
+  },
+  "notes": {
+    "5-6": {
+      "before": 72,
+      "added": 18,
+      "total": 90,
+      "daily_days": 30
+    },
+    "7-8": {
+      "before": 102,
+      "added": 0,
+      "total": 102,
+      "daily_days": 34
+    },
+    "9-12": {
+      "before": 204,
+      "added": 0,
+      "total": 204,
+      "daily_days": 68
+    }
+  },
+  "musicterms": {
+    "5-6": {
+      "before": 69,
+      "added": 21,
+      "total": 90,
+      "daily_days": 30
+    },
+    "7-8": {
+      "before": 72,
+      "added": 18,
+      "total": 90,
+      "daily_days": 30
+    },
+    "9-12": {
+      "before": 72,
+      "added": 18,
+      "total": 90,
+      "daily_days": 30
+    }
+  },
+  "color": {
+    "5-6": {
+      "before": 72,
+      "added": 18,
+      "total": 90,
+      "daily_days": 30
+    },
+    "7-8": {
+      "before": 72,
+      "added": 18,
+      "total": 90,
+      "daily_days": 30
+    },
+    "9-12": {
+      "before": 69,
+      "added": 21,
+      "total": 90,
+      "daily_days": 30
+    }
+  },
+  "typography": {
+    "5-6": {
+      "before": 54,
+      "added": 36,
+      "total": 90,
+      "daily_days": 30
+    },
+    "7-8": {
+      "before": 54,
+      "added": 36,
+      "total": 90,
+      "daily_days": 30
+    },
+    "9-12": {
+      "before": 54,
+      "added": 36,
+      "total": 90,
+      "daily_days": 30
+    }
+  },
+  "hierarchy": {
+    "5-6": {
+      "before": 84,
+      "added": 6,
+      "total": 90,
+      "daily_days": 30
+    },
+    "7-8": {
+      "before": 84,
+      "added": 6,
+      "total": 90,
+      "daily_days": 30
+    },
+    "9-12": {
+      "before": 84,
+      "added": 6,
+      "total": 90,
+      "daily_days": 30
+    }
+  },
+  "anatomy": {
+    "5-6": {
+      "before": 72,
+      "added": 18,
+      "total": 90,
+      "daily_days": 30
+    },
+    "7-8": {
+      "before": 72,
+      "added": 18,
+      "total": 90,
+      "daily_days": 30
+    },
+    "9-12": {
+      "before": 72,
+      "added": 18,
+      "total": 90,
+      "daily_days": 30
+    }
+  },
+  "muscle": {
+    "5-6": {
+      "before": 72,
+      "added": 18,
+      "total": 90,
+      "daily_days": 30
+    },
+    "7-8": {
+      "before": 72,
+      "added": 18,
+      "total": 90,
+      "daily_days": 30
+    },
+    "9-12": {
+      "before": 69,
+      "added": 21,
+      "total": 90,
+      "daily_days": 30
+    }
+  },
+  "nutrition": {
+    "5-6": {
+      "before": 84,
+      "added": 6,
+      "total": 90,
+      "daily_days": 30
+    },
+    "7-8": {
+      "before": 84,
+      "added": 6,
+      "total": 90,
+      "daily_days": 30
+    },
+    "9-12": {
+      "before": 84,
+      "added": 6,
+      "total": 90,
+      "daily_days": 30
+    }
+  },
+  "career": {
+    "5-6": {
+      "before": 72,
+      "added": 18,
+      "total": 90,
+      "daily_days": 30
+    },
+    "7-8": {
+      "before": 72,
+      "added": 18,
+      "total": 90,
+      "daily_days": 30
+    },
+    "9-12": {
+      "before": 72,
+      "added": 18,
+      "total": 90,
+      "daily_days": 30
+    }
+  },
+  "budget": {
+    "5-6": {
+      "before": 168,
+      "added": 0,
+      "total": 168,
+      "daily_days": 56
+    },
+    "7-8": {
+      "before": 168,
+      "added": 0,
+      "total": 168,
+      "daily_days": 56
+    },
+    "9-12": {
+      "before": 168,
+      "added": 0,
+      "total": 168,
+      "daily_days": 56
+    }
+  },
+  "measurement": {
+    "5-6": {
+      "before": 168,
+      "added": 0,
+      "total": 168,
+      "daily_days": 56
+    },
+    "7-8": {
+      "before": 168,
+      "added": 0,
+      "total": 168,
+      "daily_days": 56
+    },
+    "9-12": {
+      "before": 168,
+      "added": 0,
+      "total": 168,
+      "daily_days": 56
+    }
+  },
+  "spanishvocab": {
+    "5-6": {
+      "before": 84,
+      "added": 6,
+      "total": 90,
+      "daily_days": 30
+    },
+    "7-8": {
+      "before": 81,
+      "added": 9,
+      "total": 90,
+      "daily_days": 30
+    },
+    "9-12": {
+      "before": 84,
+      "added": 6,
+      "total": 90,
+      "daily_days": 30
+    }
+  },
+  "translation": {
+    "5-6": {
+      "before": 57,
+      "added": 33,
+      "total": 90,
+      "daily_days": 30
+    },
+    "7-8": {
+      "before": 57,
+      "added": 33,
+      "total": 90,
+      "daily_days": 30
+    },
+    "9-12": {
+      "before": 57,
+      "added": 33,
+      "total": 90,
+      "daily_days": 30
+    }
+  },
+  "conversation": {
+    "5-6": {
+      "before": 63,
+      "added": 27,
+      "total": 90,
+      "daily_days": 30
+    },
+    "7-8": {
+      "before": 63,
+      "added": 27,
+      "total": 90,
+      "daily_days": 30
+    },
+    "9-12": {
+      "before": 63,
+      "added": 27,
+      "total": 90,
+      "daily_days": 30
+    }
+  }
+}
