@@ -3,7 +3,7 @@
 const teacherKey='daily-spark-teacher-v1', teacherGrades=['5-6','7-8','9-12'];
 const activityIds=Object.keys(SUBJECTS); // before adding the custom-only renderer
 let activeAssignment=null, customDraft=[], teacherPresets=[], classClock=null, timerState=null, lastSummary='';
-const defaultConfig=()=>({v:1,title:'Classroom bell ringer',grade:$('grade').value,count:3,rotation:'weekdays',minutes:0,hints:true,activities:[{id:subject,topic:''}],custom:[]});
+const defaultConfig=()=>({v:1,title:'Classroom bell ringer',grade:$('grade').value,count:3,rotation:'weekdays',minutes:0,hints:true,activities:activityIds.includes(subject)?[{id:subject,topic:''}]:[],custom:[]});
 function cleanText(v,max){if(typeof v!=='string')throw Error('Text field is invalid.');const t=v.trim();if(t.length>max)throw Error('Text is too long (maximum '+max+' characters).');return t;}
 function normalizeConfig(c){
  if(!c||c.v!==1||!teacherGrades.includes(c.grade)||![1,3,5,10].includes(c.count)||!['calendar','weekdays','fixed','random'].includes(c.rotation)||![0,1,2,3,5,10,15].includes(c.minutes)||typeof c.hints!=='boolean'||!Array.isArray(c.activities)||c.activities.length>24||!Array.isArray(c.custom)||c.custom.length>12)throw Error('Invalid assignment configuration.');

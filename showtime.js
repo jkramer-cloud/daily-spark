@@ -1,0 +1,21 @@
+'use strict';
+// Showtime is a presentation/launch layer. Existing question and assignment engines are retained.
+const showGradeText=()=>({'5-6':'Grades 5–6','7-8':'Grades 7–8','9-12':'Grades 9–12'})[$('grade').value];
+function showSettings(){ $('show-grade').textContent=showGradeText();$('settings-caption').textContent=showGradeText()+' · '+($('mode').value==='practice'?'Practice':'Daily');if(!subject)$('history').textContent='Choose any activity card to play. These options apply to subject cards; the two featured challenges always have three rounds.';}
+$('grade').addEventListener('change',showSettings);$('mode').addEventListener('change',showSettings);
+function showPlaySubject(id){subject=id;start();}
+function showMixed(kind){const cfg={...defaultConfig(),title:kind==='daily'?'Today’s mixed challenge':'Surprise challenge',count:3,rotation:kind==='daily'?'calendar':'random',activities:activityIds.map(id=>({id,topic:''}))};const plan=buildPlan(cfg);session={subject:plan[0].subject,grade:cfg.grade,mode:'assignment',day:localDay(),index:0,solved:0,mistakes:0,hints:0,lastId:-1,firstTry:0,plan,config:cfg,started:Date.now(),showKind:kind};stopClassTimer();show('game');loadRound();}
+$('show-daily').onclick=()=>showMixed('daily');$('show-random').onclick=()=>showMixed('random');
+const showAgain=$('again').onclick;$('again').onclick=()=>{if(session?.showKind){showMixed(session.showKind);return;}showAgain();};
+const showFinish=finish;finish=function(){showFinish();$('show-finish-title').textContent=session.solved?'You lit up the board!':'Session complete';if(session.showKind)$('again').textContent=session.showKind==='random'?'New surprise challenge →':'Replay today’s challenge →';};
+const showOriginalRender=renderRound;renderRound=function(){showOriginalRender();$('score-round').textContent=String(session.index+1).padStart(2,'0')+(session.plan?' / '+session.plan.length:session.mode==='daily'?' / 3':'');$('score-solved').textContent=session.solved;$('score-clean').textContent=session.firstTry;$('round-label').textContent=round.done?'ROUND SOLVED ✓':(session.plan&&session.index===session.plan.length-1||session.mode==='daily'&&session.index===2?'FINAL ROUND':'ROUND '+(session.index+1))+' · '+SUBJECTS[session.subject].title;$('game').classList.toggle('round-won',round.done);};
+const showBase=show;show=function(name){showBase(name);document.body.dataset.view=name;if(name==='setup'){showSettings();document.querySelector('.show-stage').classList.toggle('assigned',!!activeAssignment);}if(name==='game')$('game').classList.remove('round-won');};
+// Optional short, original feedback tones. No audio on load and no effect on scoring.
+let showSound=false,showAudio;try{showSound=localStorage.getItem('daily-spark-show-sound')==='true'}catch{}
+function showSoundUI(){$('sound-toggle').textContent=showSound?'Sound on':'Sound off';$('sound-toggle').setAttribute('aria-pressed',String(showSound));}
+function showTone(){if(!showSound)return;try{const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;showAudio ||= new AC();if(showAudio.state==='suspended')showAudio.resume().catch(()=>{});const t=showAudio.currentTime;[523.25,783.99].forEach((f,i)=>{const osc=showAudio.createOscillator(),gain=showAudio.createGain();osc.type='sine';osc.frequency.value=f;gain.gain.setValueAtTime(0,t+i*.12);gain.gain.linearRampToValueAtTime(.065,t+i*.12+.025);gain.gain.exponentialRampToValueAtTime(.001,t+i*.12+.19);osc.connect(gain).connect(showAudio.destination);osc.start(t+i*.12);osc.stop(t+i*.12+.2);});}catch{}}
+$('sound-toggle').onclick=()=>{showSound=!showSound;try{localStorage.setItem('daily-spark-show-sound',String(showSound))}catch{}showSoundUI();if(showSound)showTone();};
+const showSolved=solved;solved=function(){if(round?.done)return;showSolved();showTone();};
+const oldShowHome=home;home=function(){oldShowHome();showSettings();};$('finishhome').onclick=home;
+// Initial state after the previous scripts have initialized the app and any deep link.
+document.body.dataset.view='setup';showSoundUI();showSettings();if(activeAssignment){document.querySelector('.show-stage').classList.add('assigned');}if(subject&&params.has('subject'))$('play-settings').open=true;
